@@ -1,10 +1,10 @@
 /* Автоматически создано scripts/make-sw.mjs */
-const CACHE = 'aero-kampa-cef859e72b7d';
+const CACHE = 'aero-kampa-1894fc94a440';
 const FILES = [
  "./",
  "assets/bayraktar-JYhKC-kd.jpg",
- "assets/esm-BqLiCQHw.js",
- "assets/esm-Bt1PXs4S.js",
+ "assets/esm-DpcGutZa.js",
+ "assets/esm-WITbIsHm.js",
  "assets/ibm-plex-mono-latin-400-normal-CvHOgSBP.woff",
  "assets/ibm-plex-mono-latin-400-normal-DMJ8VG8y.woff2",
  "assets/ibm-plex-mono-latin-500-normal-CB9ihrfo.woff",
@@ -27,11 +27,11 @@ const FILES = [
  "assets/ibm-plex-sans-latin-500-normal-BgVn5rGT.woff",
  "assets/ibm-plex-sans-latin-600-normal-Cu4Hd6ag.woff",
  "assets/ibm-plex-sans-latin-600-normal-CuJfVYMP.woff2",
- "assets/index-C9xCkdyI.css",
- "assets/index-DQSeT27z.js",
- "assets/jszip.min-nEeAeB0x.js",
- "assets/web-BQoh9yln.js",
- "assets/web-CGtjkNev.js",
+ "assets/index-BNMgCfdq.js",
+ "assets/index-CLfrV2ZA.css",
+ "assets/jszip.min-CQFobzvW.js",
+ "assets/web-CdEJC9_q.js",
+ "assets/web-Lz3yRb0r.js",
  "icon-192.png",
  "icon-512.png",
  "index.html",
